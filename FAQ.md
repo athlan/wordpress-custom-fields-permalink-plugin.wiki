@@ -13,7 +13,7 @@ function generate_dynamic_metadata( $post_meta = null, $post = null ) {
   return $post_meta;
 }
 
-add_filter( 'wpcfp_get_post_metadata', array( $this, 'generate_dynamic_metadata' ), 1, 2 );
+add_filter( 'wpcfp_get_post_metadata', 'generate_dynamic_metadata', 1, 2 );
 ```
 
 # How to generate calculated dynamic custom post meta keys and values
@@ -32,5 +32,5 @@ function generate_dynamic_metadata( $post_meta = null, $post = null ) {
   return $post_meta;
 }
 
-add_filter( 'wpcfp_get_post_metadata', array( $this, 'generate_dynamic_metadata' ), 1, 2 );
+add_filter( 'wpcfp_get_post_metadata', 'generate_dynamic_metadata', 1, 2 );
 ```
