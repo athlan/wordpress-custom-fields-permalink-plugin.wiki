@@ -1,6 +1,6 @@
 # How to generate missing custom post meta keys and values
 
-In case of missing custom post field values you can generate them on-the-fly using [`generate_dynamic_metadata`](https://github.com/athlan/wordpress-custom-fields-permalink-plugin/wiki/Plugin-hooks#generate_dynamic_metadata) filter.
+In case of missing custom post field values you can generate them on-the-fly using [`wpcfp_get_post_metadata`](https://github.com/athlan/wordpress-custom-fields-permalink-plugin/wiki/Plugin-hooks#generate_dynamic_metadata) filter.
 
 Example:
 
@@ -18,7 +18,7 @@ add_filter( 'wpcfp_get_post_metadata', 'generate_dynamic_metadata', 1, 2 );
 
 # How to generate calculated dynamic custom post meta keys and values
 
-You can generate custom post fields dynamically coding some logic using [`generate_dynamic_metadata`](https://github.com/athlan/wordpress-custom-fields-permalink-plugin/wiki/Plugin-hooks#generate_dynamic_metadata) filter.
+You can generate custom post fields dynamically coding some logic using [`wpcfp_get_post_metadata`](https://github.com/athlan/wordpress-custom-fields-permalink-plugin/wiki/Plugin-hooks#generate_dynamic_metadata) filter.
 
 Example:
 
