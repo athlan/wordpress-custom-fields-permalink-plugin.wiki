@@ -2,7 +2,7 @@
 
 Plugin allows to bind the hooks on Word Press manner using [`add_filter()`](https://developer.wordpress.org/reference/functions/add_filter/) function.
 
-### generate_dynamic_metadata
+### wpcfp_get_post_metadata
 
 ```php
 /**
