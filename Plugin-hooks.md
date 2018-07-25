@@ -17,7 +17,7 @@ $filtered_post_meta = apply_filters( 'wpcfp_get_post_metadata', $post_meta, $pos
 ```
 
 Example:
-```
+```php
 $filter = function ($post_meta, $post) {
     return $post_meta; // do dome logic with values
 };
@@ -41,7 +41,7 @@ $filtered_post_meta_value = apply_filters( 'wpcfp_get_post_metadata_single', $po
 ```
 
 Example:
-```
+```php
 $filter = function ($post_meta_value, $meta_key, $meta_key_attrs, $post) {
     return $values; // do dome logic with value
 };
