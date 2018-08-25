@@ -1,5 +1,3 @@
-We are currently working on adding more support for [ACF Plugin](https://www.advancedcustomfields.com/) (Advanced Custom Fields) (like getting values from multi checkbox, get permalink from the related post object).
+The extension for [ACF Plugin](https://www.advancedcustomfields.com/) (Advanced Custom Fields) (like getting values from multi checkbox, get permalink from the related post object) is availiable as an extenstion to this plugin.
 
-For now you can define own dynamicaly generated variabled using [`wpcfp_get_post_metadata`](https://github.com/athlan/wordpress-custom-fields-permalink-plugin/wiki/Plugin-hooks#generate_dynamic_metadata)  hook.
-
-More info in [How to generate calculated dynamic custom post meta keys and values](https://github.com/athlan/wordpress-custom-fields-permalink-plugin/wiki/FAQ#how-to-generate-calculated-dynamic-custom-post-meta-keys-and-values).
+👉  Please install [ACF Permalink](https://github.com/athlan/acf-permalink) plugin.
